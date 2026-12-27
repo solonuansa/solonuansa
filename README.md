@@ -5,8 +5,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=7AA2F7&center=true&vCenter=true&width=520&lines=Data+Science+Enthusiast;Turning+Data+Into+Insights;Deep+Learning+%7C+Computer+Vision" />
 </p>
 
----
-
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=solonuansa&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&size_weight=0.5&count_weight=0.5&card_width=400&exclude_repo=github-readme-stats" />
 </p>
@@ -16,8 +14,6 @@
 ## About Me
 
 Statistics student at Sebelas Maret University with a passion for data science, machine learning, and statistical analysis. Focused on transforming complex datasets into actionable insights and developing predictive models to address real-world challenges.
-
----
 
 ## Technical Skills
 
@@ -46,8 +42,6 @@ Statistics student at Sebelas Maret University with a passion for data science, 
   <img src="https://img.shields.io/badge/Minitab-ff6c6b?style=for-the-badge&logo=minitab&logoColor=white">
 </p>
 
----
-
 ## Areas of Interest
 
 **Data Science & Analytics**  
@@ -62,8 +56,6 @@ Modeling and predicting time series data
 **Data Visualization**  
 Creating compelling visual narratives from complex datasets
 
----
-
 ## Connect With Me
 
 <p align="center">
@@ -72,5 +64,3 @@ Creating compelling visual narratives from complex datasets
   <a href="https://www.kaggle.com/solobeningnuansa"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"></a>
   <a href="https://instagram.com/soonuansa"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
 </p>
-
----
