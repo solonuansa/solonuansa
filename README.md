@@ -64,14 +64,6 @@ Creating compelling visual narratives from complex datasets
 
 ---
 
-## Current Learning Path
-
-- Deep Learning
-- Computer Vision
-- Time Series Forecasting
-
----
-
 ## Connect With Me
 
 <p align="center">
